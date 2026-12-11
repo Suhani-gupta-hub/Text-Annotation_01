@@ -1,0 +1,53 @@
+[
+    {
+        "text": "Sundar Pichai is the CEO of Google",
+        "entities": [
+            [
+                0,
+                13,
+                "PERSON"
+            ],
+            [
+                28,
+                34,
+                "ORGANIZATION"
+            ]
+        ]
+    },
+    {
+        "text": "The Taj Mahal is located in Agra, India",
+        "entities": []
+    },
+    {
+        "text": "Mahatma Gandhi was born on 2 October 1869",
+        "entities": []
+    },
+    {
+        "text": "Isro successfully launched Chandrayaan-3 in 2023",
+        "entities": []
+    },
+    {
+        "text": "Virat Kohli plays cricket for India",
+        "entities": []
+    },
+    {
+        "text": "Amazon was founded by Jeff Bezos in Seattle",
+        "entities": []
+    },
+    {
+        "text": "The Eiffel Tower is located in Paris",
+        "entities": []
+    },
+    {
+        "text": "APJ Abdul Kalam served as the President of India",
+        "entities": []
+    },
+    {
+        "text": "Reliance Industries is headquartered in Mumbai",
+        "entities": []
+    },
+    {
+        "text": "The Great Wall of China was built over many centuries",
+        "entities": []
+    }
+]
